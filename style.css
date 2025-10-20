@@ -1,0 +1,174 @@
+body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f9; }
+header { background: #2c3e50; color: white; padding: 15px; text-align: center; font-size: 1.8em; }
+nav a { margin: 0 15px; text-decoration: none; color: #2c3e50; font-weight: bold; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+.details { display: none; text-align: left; padding: 10px; background: #eef; margin-top: 5px; border-radius: 8px; }
+label { display: block; margin: 8px 0 4px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 8px; margin-bottom: 10px; border: 1px solid #aaa; border-radius: 6px; }
+button { padding: 10px 15px; border: none; border-radius: 8px; background: #2c3e50; color: white; cursor: pointer; }
+button:hover { background: #34495e; }
+
+/* Styling for the Students section */
+.students-section p {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.students-section table {
+    font-family: Arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    text-align: left;
+}
+
+.students-section thead {
+    background-color: #f2f2f2;
+}
+
+.students-section th, .students-section td {
+    padding: 8px;
+}
+
+/* Styling for the doctor's name */
+.doctor-name {
+    font-weight: bold;
+    font-size: 1.5em;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.doctor-name span {
+    font-size: 1.2em;
+    color: #34495e;
+}
+
+/* Styling for the About Us page */
+section {
+    margin: 20px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3 {
+    color: #2c3e50;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+    padding-left: 20px;
+    text-indent: -20px;
+}
+
+ul li:before {
+    content: "✓";
+    color: green;
+    margin-right: 10px;
+}
+
+/* Styling for the applications table */
+.apps-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.apps-table th, .apps-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.apps-table th {
+    background-color: #2c3e50;
+    color: white;
+    text-transform: uppercase;
+}
+
+.apps-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.details-btn {
+    padding: 5px 10px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.details-btn:hover {
+    background-color: #34495e;
+}
+
+/* Styling for the Add Application form */
+form#appForm {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+form#appForm label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+form#appForm input,
+form#appForm select,
+form#appForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+form#appForm button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #2c3e50;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+form#appForm button:hover {
+    background-color: #34495e;
+}
+
+@media (max-width: 768px) {
+    form#appForm {
+        padding: 15px;
+    }
+
+    form#appForm input,
+    form#appForm select,
+    form#appForm textarea {
+        font-size: 0.9em;
+    }
+
+    form#appForm button {
+        font-size: 0.9em;
+    }
+}
